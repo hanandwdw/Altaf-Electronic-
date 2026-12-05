@@ -5,7 +5,7 @@ import {ShoppingBag,Search,Menu,Phone,MessageCircle,Package,ChartNoAxesCombined,
 type Product={id:number;name:string;category:string;price:number;cost:number;stock:number;emoji:string;desc:string};
 type Sale={id:number;date:string;product:string;qty:number;amount:number;cost:number};
 const initial:Product[]=[
-{id:1,name:"4K Android TV Box",category:"Android Box",price:6000,cost:3300,stock:12,emoji:"📺",desc:"Smart streaming upgrade for your television"},
+{id:1,name:"4K Android TV Box",category:"Android Box",price:6000,cost:3300,stock:12,image:"https://cf.shopee.vn/file/5bcda0095d1c4a6cf41448cc084e03c5",desc:"Smart streaming upgrade for your television"},
 {id:2,name:"Premium Type-C Cable",category:"Cables",price:450,cost:250,stock:35,emoji:"🔌",desc:"Durable fast charging cable"},
 {id:3,name:"Wireless Earbuds",category:"Audio",price:2200,cost:1550,stock:18,emoji:"🎧",desc:"Compact wireless audio experience"},
 {id:4,name:"Micro USB Cable",category:"Cables",price:250,cost:130,stock:40,emoji:"🔗",desc:"Everyday charging and data cable"},
