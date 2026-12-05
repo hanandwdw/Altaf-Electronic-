@@ -5,14 +5,14 @@ import {ShoppingBag,Search,Menu,Phone,MessageCircle,Package,ChartNoAxesCombined,
 type Product={id:number;name:string;category:string;price:number;cost:number;stock:number;emoji:string;desc:string};
 type Sale={id:number;date:string;product:string;qty:number;amount:number;cost:number};
 const initial:Product[]=[
-{id:1,name:"4K Android TV Box",category:"Android Box",price:4500,cost:3300,stock:12,emoji:"📺",desc:"Smart streaming upgrade for your television"},
+{id:1,name:"4K Android TV Box",category:"Android Box",price:6000,cost:3300,stock:12,emoji:"📺",desc:"Smart streaming upgrade for your television"},
 {id:2,name:"Premium Type-C Cable",category:"Cables",price:450,cost:250,stock:35,emoji:"🔌",desc:"Durable fast charging cable"},
 {id:3,name:"Wireless Earbuds",category:"Audio",price:2200,cost:1550,stock:18,emoji:"🎧",desc:"Compact wireless audio experience"},
 {id:4,name:"Micro USB Cable",category:"Cables",price:250,cost:130,stock:40,emoji:"🔗",desc:"Everyday charging and data cable"},
 {id:5,name:"Universal TV Remote",category:"Remotes",price:650,cost:380,stock:22,emoji:"🎛️",desc:"Easy replacement remote control"},
-{id:6,name:"Audio Video Cable",category:"Audio/Video",price:500,cost:290,stock:16,emoji:"🟥",desc:"Reliable audio and video connection"},
+{id:6,name:"Audio Video Cable",category:"Audio/Video",price:300,cost:100,stock:16,emoji:"🟥",desc:"Reliable audio and video connection"},
 {id:7,name:"Fast USB Charger",category:"Chargers",price:850,cost:540,stock:20,emoji:"⚡",desc:"Compact everyday wall charger"},
-{id:8,name:"Bluetooth Speaker",category:"Audio",price:2800,cost:2050,stock:9,emoji:"🔊",desc:"Portable speaker for music and calls"}
+{id:8,name:"Bluetooth Speaker",category:"Audio",price:1800,cost:600,stock:9,emoji:"🔊",desc:"Portable speaker for music and calls"}
 ];
 const wa="923215493376";
 function money(n:number){return "Rs. "+Number(n||0).toLocaleString("en-PK")}
